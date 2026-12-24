@@ -36,4 +36,4 @@ apksigner verify --verbose --print-certs <app>.apk
 
 ## License
 
-This repository is licensed under the **MIT + NO CLAUDE License** — see [LICENSE](LICENSE) for full terms.
+This repository is licensed under the **MIT + NO assistant License** — see [LICENSE](LICENSE) for full terms.
